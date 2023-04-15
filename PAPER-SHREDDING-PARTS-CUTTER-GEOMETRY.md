@@ -1,7 +1,10 @@
 APOORVA BHOI
 ROLL NO-1062
 USN-01FE22BEV028
+
 Cutter Geometry
+
+
 The size and shape of hooks on cutters differ according to the kind of material they are required to grab.  Many shredding blades are made of tool steel and carburizing steel, but other applications use molybdenum, chromium, and manganese low alloy steels.
 The focus of the project was to design a cutter blade for shredding machine such that it would be economical and effective in manufacturing also same time maintaining its efficiency. For serving this purpose we made some alteration in basic design for 6 teeth cutter blade with square shaped hole .The 6 teeth cutter blade is usually preferred to have a cutter blade angle in the range of 10°-20° for better efficiency. To achieve this arithmetically progressive angles, the cutter blades(with square shaped hole) are needed to be manufactured indifferent variants. For example, if 15° cutter blade angle is
 chosen, cutter blades where manufactured in 6 variants. First variant by keeping the reference angle of first teeth as 0° and then arithmetically progressing by 15°. Therefore, second variant as keeping the reference angle of first teeth as 30° and so on till 90° i.e. 6 variants are achieved. Manufacturing blades in variants has several disadvantages. To overcome these disadvantages, an alteration was made in basic design. This was
