@@ -27,3 +27,10 @@ INFORMATION GATHERING
 |3||Cut types| Strip cut, cross cut, super cross cut, micro cut.
 |---------|-------------------------|---------------------------------------------|----------------------------------------|---------------------------|
 |4| Raghavarshini K| Introduction| A paper shredder is a mechanical device used to cut sheets of paper into either strips or fine particles. Government organizations, businesses, and private individuals use shredders to destroy private, confidential, or otherwise sensitive documents.
+|||History|HISTORY:
+
+Until the mid-1980s, it was rare for paper shredders to be used by non-government entities.
+
+A high-profile example of their use was when the U.S. embassy in Iran used shredders to reduce paper pages to strips before the embassy was taken over in 1979, but some documents were reconstructed from the strips, as detailed below.
+
+After Colonel Oliver North told Congress that he used a Schleicher cross-cut model to shred Iran-Contra documents, sales for that company increased nearly 20 percent in 1987.|
