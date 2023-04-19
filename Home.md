@@ -10,4 +10,4 @@ Team members information
 |2|Raghavarshini.K|1020|01FE22BCS101|
 |3|Akshay Tonni|1042|01FE22BEV008|
 |4|Apoorva Bhoi|1062|01FE22BEV028|
-|5|Anushree.Kulkarni|1068|01FE22BEV034|
+|5|Anushree Kulkarni|1068|01FE22BEV034|
