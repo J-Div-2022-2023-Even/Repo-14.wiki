@@ -26,3 +26,24 @@ FUNCTION FROM USER PERSPECTIVE
 
 ![function tree](https://user-images.githubusercontent.com/130585649/236111925-c2c74d54-f888-42eb-9197-43f4469c6502.png)
 ![](Doc1)
+
+
+SELECTION MEANS FOR CONCEPT GENERATION
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+
+ 
+Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4|
+-------------|-----------|-----------|-----------|----------|
+sensors | capacitive sensors | capacitive sensors | capacitive sensors | capasitive sensors
+Cut types(blades) | double bladed shredders | double bladed shredders | light weight blades | heavy duty blades
+motor | DC motor | PMDC motor | DC motor | DC motor
+shaft | single shaft | multipal shaft | single shaft | multiple shaft
+collevcting bin | automatically sensor operating bin |   | manually opetaring bin | locable bin
+security | enter passward | app controller | fingerprint detection | access using card
+
+
+<!--EndFragment-->
+</body>
+</html>
