@@ -1,3 +1,11 @@
+**Concept 1**
+![IMG_20230504_091154](https://user-images.githubusercontent.com/130586485/236181183-f88f0d1a-6358-4fc1-b716-a326b36d7df2.jpg)
+
+![IMG_20230504_091239](https://user-images.githubusercontent.com/130586485/236181227-8ed59c3b-bb51-4802-b1ea-e88537a06f9a.jpg)
+![IMG_2023050
+![IMG_20230504_091403](https://user-images.githubusercontent.com/130586485/236181412-ddb20ea1-08f4-40ff-bea8-7258bdb39420.jpg)
+4_091329](https://user-images.githubusercontent.com/130586485/236181353-571ad296-3a3f-43ea-9b4d-b76109e2a08c.jpg)
+
 **PUGH CHART**
 
 **5.1 JUSTIFICATION OF SCORE**
@@ -98,4 +106,13 @@ Subsystem 4 | Subsystem 1 | Subsystem 2 | Subsystem 3
 Spatial | NO | NO | NO
 Data | NO | NO | YES
 Material | NO | NO | YES
+
+
+**FINAL DESIGN**
+
+![IMG_20230504_091154](https://user-images.githubusercontent.com/130586485/236181541-528448f9-099e-4ddf-907d-fe8ab5f0fe0c.jpg)
+![IMG_20230504_091239](https://user-images.githubusercontent.com/130586485/236181606-3307d246-1c5f-472e-b410-9d5ecd03a067.jpg)
+![IMG_20230504_091329](https://user-images.githubusercontent.com/130586485/236181709-9026b1fa-6c6a-472d-8034-84b957523fec.jpg)
+
+
 
