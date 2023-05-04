@@ -34,25 +34,25 @@ Total |   | 20 | 8 | 0 | 12 | 14
 Design No. | Objective | Score Allocated | Justification for the Score
 -- | -- | -- | --
 1 | Safety | 8 | much safer than datum
-  ||convineance | 0 | easy to use as datum
-  ||Portability | 0 | same as datum
+  ||convineance | 0 | comparable to datum
+  ||Portability | 0 |Comparable to datum
   ||efficiency | 6 | can shred more paper as compared to datum
   ||cost | 6 |  
 2 | Safety | 8 | much more safer than datum since there are many sensors which ensures much safety
-  ||convineance | 0 | same as datum
+  ||convineance | 0 | Comparable to datum
   ||cost | -6 | parts are little costly than datum
   ||efficiency | 6 | can shred more paper as compared to datum
-  ||portability | 0 | same as datum
-3 | Safety | 0 | same as datum|
-  ||convinience | 0 | same as datum
+  ||portability | 0 | Comparable to datum
+3 | Safety | 0 | Comparable to datum|
+  ||convinience | 0 |Comparable to datum
   ||cost | 6 | less costly since parts are easily available
   ||efficiency | 6 | can shred more paper as compared to datum
-  ||portability | 0 | same as datum
+  ||portability | 0 | Comparable to datum
 4 | Safety | 8 | more safer than datum since the blades are placed away feom the feeder
-  ||conviniance | 0 | same as datum
-  ||cost | 0 | same as datum
+  ||conviniance | 0 | Comparable to datum
+  ||cost | 0 | Comparable to datum
   ||efficiency | 6 | can shred more paper as compared to datum
-  ||portability | 0 | same as datum
+  ||portability | 0 | Comparable to datum
 
 
 
