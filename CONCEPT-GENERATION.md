@@ -31,7 +31,7 @@ FUNCTION FROM USER PERSPECTIVE
 SELECTION MEANS FOR CONCEPT GENERATION
 <html>
 <body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+<!--StartFragment--><google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
 
  
 Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4|
