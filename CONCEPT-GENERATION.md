@@ -36,7 +36,7 @@
  **MORPHOLOGICAL CHART**
 Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4|
 -----------|--------------|---------|---------|---------|--------|
-1 | Sensors | Capacitive sensors | Ultrasonic sensor | Photoelectric sensor | Inductive sensor
+1 | Sensors | Capacitive sensors| Ultrasonic sensor| Photoelectric sensor | Inductive sensor
 2 | Blades | Carburizing steel shredder blade | Heavy duty blades | Lightweight blades | Doubled bladed shredders
 3 | Motor | Stepper motor | PMDC motor | Power motor | DC motor
 4 | Shaft | Single Shaft | Multi shaft |   |  
