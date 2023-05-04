@@ -1,10 +1,39 @@
-**Concept 1**
+**CONCEPT 1: AMEY**
 ![IMG_20230504_091154](https://user-images.githubusercontent.com/130586485/236181183-f88f0d1a-6358-4fc1-b716-a326b36d7df2.jpg)
 
 ![IMG_20230504_091239](https://user-images.githubusercontent.com/130586485/236181227-8ed59c3b-bb51-4802-b1ea-e88537a06f9a.jpg)
-![IMG_2023050
-![IMG_20230504_091403](https://user-images.githubusercontent.com/130586485/236181412-ddb20ea1-08f4-40ff-bea8-7258bdb39420.jpg)
-4_091329](https://user-images.githubusercontent.com/130586485/236181353-571ad296-3a3f-43ea-9b4d-b76109e2a08c.jpg)
+
+![WhatsApp Image 2023-05-04 at 19 47 15](https://user-images.githubusercontent.com/130586485/236236032-71e66726-45f9-4cd2-b5c2-809e7ca8c1f9.jpg)
+
+
+**CONCEPT 2:RAGHAVARSHINI**
+
+
+
+
+
+**CONCEPT 3:AKSHAY**
+
+
+
+
+![WhatsApp Image 2023-05-04 at 16 32 54](https://user-images.githubusercontent.com/130586485/236236583-2b4bd351-7d41-4b7d-84d6-a926c945e4bd.jpg)
+
+
+
+**CONCEPT 4:APOORVA**
+
+
+
+![WhatsApp Image 2023-05-04 at 19 38 07](https://user-images.githubusercontent.com/130586485/236233695-c0dc690a-effe-4986-a0cc-937a43c25f04.jpg)
+
+**CONCEPT 5: ANUSHREE**
+
+
+
+![WhatsApp Image 2023-05-04 at 19 39 08](https://user-images.githubusercontent.com/130586485/236233478-966c744d-c6a9-4e6d-9558-ff3288f050f5.jpg)
+![WhatsApp Image 2023-05-04 at 19 38 47](https://user-images.githubusercontent.com/130586485/236234479-66dfbc9e-3240-4a95-8a2f-fbe358008c3a.jpg)
+
 
 **PUGH CHART**
 
@@ -112,7 +141,8 @@ Material | NO | NO | YES
 
 ![IMG_20230504_091154](https://user-images.githubusercontent.com/130586485/236181541-528448f9-099e-4ddf-907d-fe8ab5f0fe0c.jpg)
 ![IMG_20230504_091239](https://user-images.githubusercontent.com/130586485/236181606-3307d246-1c5f-472e-b410-9d5ecd03a067.jpg)
-![IMG_20230504_091329](https://user-images.githubusercontent.com/130586485/236181709-9026b1fa-6c6a-472d-8034-84b957523fec.jpg)
+![WhatsApp Image 2023-05-04 at 19 47 15](https://user-images.githubusercontent.com/130586485/236235937-7956e2a3-de81-40e1-baba-3a3b41591396.jpg)
+
 
 
 
