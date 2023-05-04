@@ -6,7 +6,7 @@ FUNCTION FROM DESIGNER PERSPECTIVE
 |3| Fix the paper in the roller|
 |4|Roll the paper inside into the shredder|
 |5|Activate the motors|
-|6|paper to be alligned in such a way that|
+|6|paper to be alligned in such a way that paper is shredded|
 |7|Shred the paper of given cut type|
 |8|shredded paper to be rolled out in the bin|
 |9|Store it in the bin|
@@ -21,4 +21,4 @@ FUNCTION FROM USER PERSPECTIVE
 |2|show the process when the paper goes in|
 |3|Display how many papers are shredded|
 |4|indicate when the bin is full|
-|5|Provide a beep sound when each paper is|
+|5|Provide a beep sound when each paper is shredded|
