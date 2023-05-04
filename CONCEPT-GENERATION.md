@@ -28,6 +28,26 @@ FUNCTION FROM USER PERSPECTIVE
 ![](Doc1)
 
 
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
+
+  
+ MORPHOLOGICAL CHART
+Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4|
+-----------|--------------|---------|---------|---------|--------|
+1 | Sensors | Capacitive sensors | Ultrasonic sensor | Photoelectric sensor | Inductive sensor
+2 | Blades | Carburizing steel shredder blade | Heavy duty blades | Lightweight blades | Doubled bladed shredders
+3 | Motor | Stepper motor | PMDC motor | Power motor | DC motor
+4 | Shaft | Single Shaft | Multi shaft |   |  
+5 | Collecting bin | Lockable bin | Manually operating bin | Automatically sensor operated bin |  
+6 | Security | Key lock | Access using cards | Enter password | Fingerprint detection
+
+<!--EndFragment-->
+</body>
+</html>
+
+
 SELECTION MEANS FOR CONCEPT GENERATION
 <html>
 <body>
