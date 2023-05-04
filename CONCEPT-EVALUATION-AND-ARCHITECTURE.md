@@ -85,7 +85,7 @@ Material | NO | YES | NO
   |   |   |  
   |   |   |  
 Subsystem 2 | Subsystem 1 | Subsystem 3 | Subsystem 4
-Spatial | NO | NO | NO
+Spatial | NO | YES | NO
 Data | NO | YES | NO
 Material | YES | YES | NO
   |   |   |  
