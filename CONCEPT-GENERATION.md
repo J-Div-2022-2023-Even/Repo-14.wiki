@@ -1,5 +1,5 @@
 
-FUNCTION FROM DESIGNER PERSPECTIVE
+**FUNCTION FROM DESIGNER PERSPECTIVE**
 |S.no| Functions|
 |----|----------|
 |1|Enter the security credentials|
@@ -15,7 +15,7 @@ FUNCTION FROM DESIGNER PERSPECTIVE
 |11|stop function if the paper is struck|
 |12|Display a message on the screen in case of some malfunction takes place|
 
-FUNCTION FROM USER PERSPECTIVE
+**FUNCTION FROM USER PERSPECTIVE**
 |S.no| Function|
 |----|---------|
 |1|shred the paper of required cut type|
@@ -33,7 +33,7 @@ FUNCTION FROM USER PERSPECTIVE
 <!--StartFragment--><google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
 
   
- MORPHOLOGICAL CHART
+ **MORPHOLOGICAL CHART**
 Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4|
 -----------|--------------|---------|---------|---------|--------|
 1 | Sensors | Capacitive sensors | Ultrasonic sensor | Photoelectric sensor | Inductive sensor
@@ -48,7 +48,7 @@ Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4|
 </html>
 
 
-SELECTION MEANS FOR CONCEPT GENERATION
+**SELECTION MEANS FOR CONCEPT GENERATION**
 <html>
 <body>
 <!--StartFragment--><google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
