@@ -1,4 +1,5 @@
-![](Doc1)FUNCTION FROM DESIGNER PERSPECTIVE
+
+FUNCTION FROM DESIGNER PERSPECTIVE
 |S.no| Functions|
 |----|----------|
 |1|Enter the security credentials|
@@ -22,3 +23,6 @@ FUNCTION FROM USER PERSPECTIVE
 |3|Display how many papers are shredded|
 |4|indicate when the bin is full|
 |5|Provide a beep sound when each paper is shredded|
+
+![function tree](https://user-images.githubusercontent.com/130585649/236111925-c2c74d54-f888-42eb-9197-43f4469c6502.png)
+![](Doc1)
