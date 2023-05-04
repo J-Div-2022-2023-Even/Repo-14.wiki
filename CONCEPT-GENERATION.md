@@ -36,12 +36,12 @@
  ## MORPHOLOGICAL CHART
 Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4|
 -----------|--------------|---------|---------|---------|--------|
-1 | Sensors | Capacitive sensors| Ultrasonic sensor| Photoelectric sensor | Inductive sensor
-2 | Blades | Carburizing steel shredder blade | Heavy duty blades | Lightweight blades | Doubled bladed shredders
-3 | Motor | Stepper motor | PMDC motor | Power motor | DC motor
-4 | Shaft | Single Shaft | Multi shaft |   |  
-5 | Collecting bin | Lockable bin | Manually operating bin | Automatically sensor operated bin |  
-6 | Security | Key lock | Access using cards | Enter password | Fingerprint detection
+1 | Sensors | Capacitive sensors![image](https://user-images.githubusercontent.com/130585649/236119892-18dfb332-6565-48d4-b26e-43b4029f3b76.png)| Ultrasonic sensor![image](https://user-images.githubusercontent.com/130585649/236119999-e09cb311-193c-4b0d-b73c-2e1cd4fb649c.png)| Photoelectric sensor![image](https://user-images.githubusercontent.com/130585649/236120114-efb7396f-e134-4d11-8929-263755a1d6c4.png)| Inductive sensor![image](https://user-images.githubusercontent.com/130585649/236120214-a3f17874-351f-430b-ad2f-2cd8f8a4c27d.png)
+2 | Blades | Carburizing steel shredder blade![image](https://user-images.githubusercontent.com/130585649/236120332-360dea77-f367-485d-83a4-97e09169bc30.png)| Heavy duty blades![image](https://user-images.githubusercontent.com/130585649/236120451-25447b7d-5b3e-4e52-bc03-c26e7519d379.png) | Lightweight blades![image](https://user-images.githubusercontent.com/130585649/236120750-812aa8de-eeef-40ea-b89a-02eb22cef2e2.png)| Doubled bladed shredders![image](https://user-images.githubusercontent.com/130585649/236120828-fd0f3ab0-cce5-48c5-916e-126c7bd8b055.png)
+3 | Motor | Stepper motor![image](https://user-images.githubusercontent.com/130585649/236121009-175fd691-a433-441c-8225-37c73680d90d.png) | PMDC motor![image](https://user-images.githubusercontent.com/130585649/236121092-914ca09f-0ae2-4489-84c3-e5fd7b058614.png)| Power motor![image](https://user-images.githubusercontent.com/130585649/236121172-d2a9df26-37ec-4d9d-8907-bb04e4c3816b.png) | DC motor![image](https://user-images.githubusercontent.com/130585649/236121231-7d0a1403-bd54-41ad-b1ee-19629b825b73.png)
+4 | Shaft | Single Shaft![image](https://user-images.githubusercontent.com/130585649/236121528-7eeb5741-8266-4eb2-8355-cfaa3eec078a.png) | Multi shaft![image](https://user-images.githubusercontent.com/130585649/236121667-71297366-5b8f-4ced-b8f3-767514ee4ba5.png) |   |  
+5 | Collecting bin | Lockable bin![image](https://user-images.githubusercontent.com/130585649/236121922-8ae724b0-feaa-4219-a558-f73910c5aa09.png)| Manually operating bin![image](https://user-images.githubusercontent.com/130585649/236122045-c750d571-693a-4ce5-9774-bd9e2b22fed2.png) | Automatically sensor operated bin ![image](https://user-images.githubusercontent.com/130585649/236122226-69b3811e-d88b-46f4-bc17-20ea455215ac.png)|  
+6 | Security | Key lock | Access using cards![image](https://user-images.githubusercontent.com/130585649/236122675-8cfce5ea-157a-40fd-ac37-2553977a3b13.png) | Enter password | Fingerprint detection![image](https://user-images.githubusercontent.com/130585649/236122874-a9618268-db5e-474c-9255-09e1041ef962.png)
 
 <!--EndFragment-->
 </body>
