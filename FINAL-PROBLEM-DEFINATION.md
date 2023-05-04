@@ -25,7 +25,7 @@ The machine should be designed to work efficiently with key lock security system
 3 | how small you want the paper to be shredded | depends | yes |   |  
 4 | dimensions of the machine | should not exceed 2feet x 2feet |   |   | yes
 5 | what type of the paper is needed to be shredded | any type | yes |   |  
-6 | what must be cutting rate | 6-8 papers per minute |   |   | yes
+6 | what must be cutting rate | min 2 papers per minute |   |   | yes
 7 | should it be portable | yes | yes |   |  
 8 | should it be automatic or manual | automatic | yes |   |  
 10 | what must be the cut type | strip/cross/micro cuts | yes |   |  
