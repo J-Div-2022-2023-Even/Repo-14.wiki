@@ -44,19 +44,6 @@
 
 # 5.5 BILL OF MATERIALS
 
-| Sl No. | MATERIAL | QUANTITY | DESCRIPTION | COST |
-| 1 | ARDUINO MEGA 2560  |  1 | -  | 1350 |
-| 2 | ACRYLIC SHEET | 1 |   |  |
-| 3 |   |   |   |  |
-| 4 |   |   |   |  |
-| 5 |   |   |   |  |
-| 6 |   |   |   |  |
-| 7 |   |   |   |  |
-| 8 |   |   |   |  |
-| 9 |   |   |   |  |
-| 10 |   |   |   |  |
-| 11 |   |   |   |  |
-| 12 |   |   |   |  |
 
 
 
