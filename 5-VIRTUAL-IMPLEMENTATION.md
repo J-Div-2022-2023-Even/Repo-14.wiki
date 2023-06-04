@@ -1,1 +1,44 @@
-**2D MODEL**
+# 5.1 2D MODEL
+
+**FRONT VIEW:**
+
+**SIDE VIEW 1:**
+
+**SIDE VIEW 2:**
+
+**BLADE 1:**
+
+**BLADE 2:**
+
+
+
+
+# 5.2 3D MODEL
+
+
+**FRONT VIEW:**
+
+**SIDE VIEW 1:**
+
+**SIDE VIEW 2:**
+
+**BLADE 1:**
+
+**BLADE 2:**
+
+
+
+# 5.3 CIRCUIT DIAGRAM
+
+
+
+
+
+
+# 5.4 FLOWCHART
+
+
+
+
+
+# 5.5 BILL OF MATERIALS
