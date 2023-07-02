@@ -1,4 +1,4 @@
-# SPRINT 1
+# SPRINT 1 [Shaft movement]
 
 MECHANISM
 
@@ -11,6 +11,20 @@ In the first sprint we built the outer body and also we fixed the shafts to the 
 
 ![WhatsApp Image 2023-07-02 at 12 47 42](https://github.com/J-Div-2022-2023-Even/Repo-14/assets/130585649/23a00b0b-bec0-40d9-acb9-4208f7aa6b66)
 
+![WhatsApp Image 2023-07-02 at 12 33 32](https://github.com/J-Div-2022-2023-Even/Repo-14/assets/130585649/102714e9-ae2e-4884-82c6-9a72610da1bc)
+
 
 https://github.com/J-Div-2022-2023-Even/Repo-14/assets/130585649/12ae788d-a612-4840-a17c-556eb4400180
+
+
+# SPRINT 2 [lid movement]
+MECHANISM
+In the second sprint, we have used two rack and pinion for the lid movement, which is connect to two DC motors respectively. The DC motor which we have used is of 60rpm. The user will be provided with buttons . If the user wants a particular cut-type, then press the button and the lid will move providing the space for the input. Similarly if the user wants the second cut-type then the lid will move in the opposite direction providing input for the second cut-type.
+
+https://github.com/J-Div-2022-2023-Even/Repo-14/assets/130585649/9ad162d4-2751-44f2-a7ee-336e77e6f555
+
+![WhatsApp Image 2023-07-02 at 12 48 50](https://github.com/J-Div-2022-2023-Even/Repo-14/assets/130585649/ac381725-5534-4312-a5a2-4d407b7fc604)
+
+ 
+
 
