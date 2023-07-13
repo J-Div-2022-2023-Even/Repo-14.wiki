@@ -84,3 +84,6 @@ Nuts and bolts | 0.01 |   | 0.002 |   | 0.025 | 20 |   | 0.5 |   | 25 | 12.5
 
 The material(aluminium) which had been used for blades gives higher embodied energy.
 In the place of aluminium, acrylic can be used which gives lesser embodied energy as it has lower unit embodied energy.
+
+![WhatsApp Image 2023-07-13 at 08 49 51](https://github.com/J-Div-2022-2023-Even/Repo-14/assets/130585649/16a51e9c-91fd-4e2c-bcbb-7c712c1a7782)
+
