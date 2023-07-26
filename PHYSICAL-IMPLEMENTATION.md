@@ -34,4 +34,7 @@ https://github.com/J-Div-2022-2023-Even/Repo-14/assets/130585649/4560e0ab-6f36-4
 
 
 
+App Layout
+
+![image](https://github.com/J-Div-2022-2023-Even/Repo-14/assets/130586485/1bec6edb-a9b2-4d15-9e11-b6140cfdf761)
 
